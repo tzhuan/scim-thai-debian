@@ -1,7 +1,27 @@
+2008-05-24  Theppitak Karoonboonyanan  <thep@linux.thai.net>
+
+	* NEWS:
+	=== Version 0.1.1 ===
+
+2008-05-24  Theppitak Karoonboonyanan  <thep@linux.thai.net>
+
+	* Makefile.am: Remove mkinstalldirs from EXTRA_DIST, fixing
+	'make dist' error.
+	* ChangeLog: Fix typos configure.in -> configure.ac.
+
+2007-12-18  Theppitak Karoonboonyanan  <thep@linux.thai.net>
+
+	* src/scim_thai_imengine.cpp: Add missing #include <string.h>, fixing
+	FTBFS with gcc-4.3 (Debian Bug #455624).
+
+2006-09-17  Theppitak Karoonboonyanan  <thep@linux.thai.net>
+
+	* configure.ac: Post-release version bump.
+
 2006-07-20  Theppitak Karoonboonyanan  <thep@linux.thai.net>
 
 	* README: Added some info.
-	* configure.in, NEWS:
+	* configure.ac, NEWS:
 	=== Version 0.1.0 ===
 
 2006-07-20  Theppitak Karoonboonyanan  <thep@linux.thai.net>
