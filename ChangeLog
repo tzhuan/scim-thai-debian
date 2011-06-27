@@ -1,3 +1,31 @@
+2011-06-27  Theppitak Karoonboonyanan  <thep@linux.thai.net>
+
+	* configure.ac, NEWS:
+	=== Version 0.1.2 ===
+
+2011-06-26  Theppitak Karoonboonyanan  <thep@linux.thai.net>
+
+	* src/Makefile.am (thai_la_LDFLAGS, thai_imengine_setup_la_LDFLAGS):
+	Split libraries into *_LIBADD targets, to allow "-Wl,--as-needed"
+	or other configured LDFLAGS insertion before -lxxx flags.
+
+2010-06-29  Theppitak Karoonboonyanan  <thep@linux.thai.net>
+
+	* configure.ac: Add AC_CONFIG_MACRO_DIR() as suggested by libtoolize
+	message.
+	* Makefile.am: Remove unrelated m4/ChangeLog from EXTRA_DIST.
+	* src/Makefile.am: Add $(LIBTHAI_CFLAGS) to CFLAGS for building
+	thai_imengine_setup.la, fixing FTBFS when libthai is not installed in
+	standard include dirs.
+
+2010-06-29  Theppitak Karoonboonyanan  <thep@linux.thai.net>
+
+	* configure.ac: Post-release version suffix added.
+
+	* configure.ac: Add AM_GNU_GETTEXT_VERSION() macro so that gettext
+	  files can be updated with autopoint.
+	* autogen.sh: Invoke autopoint instead of gettextize.
+
 2008-05-24  Theppitak Karoonboonyanan  <thep@linux.thai.net>
 
 	* NEWS:
