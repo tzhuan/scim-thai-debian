@@ -6,7 +6,7 @@ Build-Depends: debhelper (>= 7.0.50~), dh-autoreconf (>= 4), libltdl-dev,
  pkg-config, gettext, autopoint, chrpath, libscim-dev (>= 1.4.6), libthai-dev
 Vcs-Git: git://git.debian.org/git/collab-maint/scim-thai.git
 Vcs-Browser: http://anonscm.debian.org/gitweb/?p=collab-maint/scim-thai.git
-Homepage: http://libthai.sourceforge.net
+Homepage: http://linux.thai.net/projects/libthai
 Standards-Version: 3.9.2
 
 Package: scim-thai
