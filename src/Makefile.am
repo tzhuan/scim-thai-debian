@@ -25,7 +25,8 @@ thai_la_LDFLAGS = \
 	-avoid-version \
 	-rpath $(moduledir) \
 	-module \
-	$(LIBTOOL_EXPORT_OPTIONS) \
+	$(LIBTOOL_EXPORT_OPTIONS)
+thai_la_LIBADD = \
 	$(SCIM_LIBS) \
 	$(LIBTHAI_LIBS)
 
@@ -35,14 +36,17 @@ setupmodule_LTLIBRARIES = thai-imengine-setup.la
 
 thai_imengine_setup_la_SOURCES = scim_thai_imengine_setup.cpp
 
-thai_imengine_setup_la_CFLAGS = $(SCIM_GTKUTILS_CFLAGS) $(SCIM_CFLAGS)
-thai_imengine_setup_la_CXXFLAGS = $(SCIM_GTKUTILS_CFLAGS) $(SCIM_CFLAGS)
+thai_imengine_setup_la_CFLAGS = \
+	$(SCIM_GTKUTILS_CFLAGS) $(SCIM_CFLAGS) $(LIBTHAI_CFLAGS)
+thai_imengine_setup_la_CXXFLAGS = \
+	$(SCIM_GTKUTILS_CFLAGS) $(SCIM_CFLAGS) $(LIBTHAI_CFLAGS)
 
 thai_imengine_setup_la_LDFLAGS = \
 	-avoid-version \
 	-rpath $(moduledir) \
 	-module \
-	$(LIBTOOL_EXPORT_OPTIONS) \
+	$(LIBTOOL_EXPORT_OPTIONS)
+thai_imengine_setup_la_LIBADD = \
 	$(SCIM_GTKUTILS_LIBS) \
 	$(SCIM_LIBS)
 endif
