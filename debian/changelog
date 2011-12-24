@@ -1,3 +1,20 @@
+scim-thai (0.1.2-2) unstable; urgency=low
+
+  * Packaging moved to alioth, update Vcs-* accordingly
+  * Point Homepage directly to linux.thai.net page
+  * debian/control, debian/copyright, debian/install: Apply wrap-and-sort
+  * Build with hardening flags
+    - Bump debhelper compat to level 9.
+    - B-Dep on dpkg-dev (>= 0.16.1~) for dpkg-buildflags.
+    - B-Dep on debhelper (>= 8.9.0~) for dh_auto_configure that uses
+      dpkg-buildflags.
+    - debian/rules:
+      + Use DEB_LDFLAGS_MAINT_APPEND to add --as-needed linker flag.
+      + Add DEB_BUILD_MAINT_OPTIONS to also enable bindnow
+    - Override package-needs-versioned-debhelper-build-depends lintian warning.
+
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Sat, 24 Dec 2011 13:24:24 +0700
+
 scim-thai (0.1.2-1) unstable; urgency=low
 
   * New upstream release
