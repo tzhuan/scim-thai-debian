@@ -5,8 +5,9 @@ Maintainer: Theppitak Karoonboonyanan <thep@debian.org>
 Build-Depends:
  autopoint,
  chrpath,
- debhelper (>= 7.0.50~),
+ debhelper (>= 8.9.0~),
  dh-autoreconf (>= 4),
+ dpkg-dev (>= 0.16.1~),
  gettext,
  libltdl-dev,
  libscim-dev (>= 1.4.6),

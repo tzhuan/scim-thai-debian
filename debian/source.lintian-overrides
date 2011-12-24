@@ -1,0 +1,3 @@
+# We are using experimental version of debhelper
+scim-thai source: package-needs-versioned-debhelper-build-depends 9
+
