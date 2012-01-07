@@ -7,7 +7,7 @@ Build-Depends:
  chrpath,
  debhelper (>= 8.9.0~),
  dh-autoreconf (>= 4),
- dpkg-dev (>= 0.16.1~),
+ dpkg-dev (>= 1.16.1~),
  gettext,
  libltdl-dev,
  libscim-dev (>= 1.4.6),
