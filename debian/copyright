@@ -1,4 +1,4 @@
-Format: http://anonscm.debian.org/viewvc/dep/web/deps/dep5.mdwn?view=co&revision=174
+Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0
 Upstream-Name: scim-thai
 Upstream-Contact: Theppitak Karoonboonyanan <thep@linux.thai.net>
 Source: ftp://linux.thai.net/pub/thailinux/software/libthai/
