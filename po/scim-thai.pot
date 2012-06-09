@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: scim-thai 0.1.2\n"
+"Project-Id-Version: scim-thai 0.1.3\n"
 "Report-Msgid-Bugs-To: thep@linux.thai.net\n"
-"POT-Creation-Date: 2011-06-25 14:05+0700\n"
+"POT-Creation-Date: 2012-06-09 16:48+0700\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -25,62 +25,62 @@ msgstr ""
 msgid "An IMEngine Module for Thai."
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:178
+#: src/scim_thai_imengine_setup.cpp:175
 msgid "Keyboard layout:"
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:194
+#: src/scim_thai_imengine_setup.cpp:191
 msgid "_Ketmanee"
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:200
+#: src/scim_thai_imengine_setup.cpp:197
 msgid "The traditional typewriter layout, the most popular one in the market."
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:210
+#: src/scim_thai_imengine_setup.cpp:207
 msgid "_TIS-820.2538"
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:216
+#: src/scim_thai_imengine_setup.cpp:213
 msgid ""
 "National standard layout derived from Ketmanee, with some extra characters."
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:226
+#: src/scim_thai_imengine_setup.cpp:223
 msgid "_Pattachote"
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:232
+#: src/scim_thai_imengine_setup.cpp:229
 msgid ""
 "Keyboard layout designed by Sarit Pattachote from a statistical research."
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:241
+#: src/scim_thai_imengine_setup.cpp:238
 msgid "Input sequence check mode:"
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:257
+#: src/scim_thai_imengine_setup.cpp:254
 msgid "_No Check"
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:262
+#: src/scim_thai_imengine_setup.cpp:259
 msgid "Let all key sequences pass through."
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:271
+#: src/scim_thai_imengine_setup.cpp:268
 msgid "_Basic Check"
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:277
+#: src/scim_thai_imengine_setup.cpp:274
 msgid ""
 "Check using basic rule, just to guarantee character order to be suitable for "
 "display."
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:287
+#: src/scim_thai_imengine_setup.cpp:284
 msgid "_Strict Check"
 msgstr ""
 
-#: src/scim_thai_imengine_setup.cpp:293
+#: src/scim_thai_imengine_setup.cpp:290
 msgid "Check using more strict orthographical rules."
 msgstr ""
