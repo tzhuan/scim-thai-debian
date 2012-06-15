@@ -10,7 +10,7 @@ Build-Depends:
  dpkg-dev (>= 1.16.1~),
  gettext,
  libltdl-dev,
- libscim-dev (>= 1.4.6),
+ libscim-dev (>= 1.4.13-5),
  libthai-dev,
  pkg-config
 Vcs-Git: git://git.debian.org/git/collab-maint/scim-thai.git
