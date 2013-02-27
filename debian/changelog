@@ -1,3 +1,18 @@
+scim-thai (0.1.3-2) unstable; urgency=medium
+
+  * Convert to Multi-Arch, fixing FTBFS.
+    moduledir has been changed to multi-arch location since libscim-dev
+    1.4.14-2. So, switch accordingly to fix FTBFS.
+    - debian/install: Replace /usr/lib/ with /usr/lib/*/
+    - Bump libscim-dev B-Dep to 1.4.14-2.
+    - Bump dpkg-dev B-Dep to 1.16.2, for multi-arch support.
+    - Mark scim-thai "Multi-Arch: same".
+    - Add "Pre-Depends: ${misc:Pre-Depends} to scim-thai.
+    - Thanks to Prach Pongpanich and Ubuntu's Colin Watson, closes: #700941.
+  * Urgency medium due to RC bug fix.
+
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Wed, 27 Feb 2013 17:39:50 +0700
+
 scim-thai (0.1.3-1) unstable; urgency=low
 
   * Imported Upstream version 0.1.3
