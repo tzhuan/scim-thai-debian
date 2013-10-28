@@ -4,7 +4,7 @@ Upstream-Contact: Theppitak Karoonboonyanan <thep@linux.thai.net>
 Source: ftp://linux.thai.net/pub/thailinux/software/libthai/
 
 Files: *
-Copyright: 2006-2011 Theppitak Karoonboonyanan <thep@linux.thai.net>
+Copyright: 2006-2012 Theppitak Karoonboonyanan <thep@linux.thai.net>
 License: GPL-2+
 
 Files: debian/*
