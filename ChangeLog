@@ -1,3 +1,69 @@
+2016-06-17  Theppitak Karoonboonyanan  <theppitak@gmail.com>
+
+	* configure.ac, NEWS:
+	=== Version 0.1.4 ===
+
+2016-06-17  Theppitak Karoonboonyanan  <theppitak@gmail.com>
+
+	Update project info.
+
+	* AUTHOR: Update my e-mail address.
+	* README: Use LTN URL instead of sourceforge for the LibThai project.
+
+2016-06-16  Theppitak Karoonboonyanan  <theppitak@gmail.com>
+
+	Fix 'make distcheck' error.
+
+	This package installs SCIM module in the directory queried
+	from scim pkg-config. This fails 'make distcheck', as the
+	--prefix option is not obeyed. What suggested in GNU Automake
+	manual is to prevent the ${prefix} substitution:
+
+	https://www.gnu.org/software/automake/manual/html_node/Hard_002dCoded-Install-Paths.html
+
+	From now on, user has to pass --prefix explicitly to get the
+	module installed at the right place, which should already be
+	the case for most builds.
+
+	* configure.ac:
+	  - Call pkg-config with ${prefix} substitution prevented
+	    when querying icondir and moduledir.
+
+2016-06-16  Theppitak Karoonboonyanan  <theppitak@gmail.com>
+
+	Switch to XZ tarball compression.
+
+	* configure.ac:
+	  - Pass "dist-xz no-dist-gzip" options to AM_INIT_AUTOMAKE().
+
+2016-01-22  Theppitak Karoonboonyanan  <theppitak@gmail.com>
+
+	Drop deprecated GtkAlignment.
+
+	* src/scim_thai_imengine_setup.cpp (create_setup_window):
+	  - Remove intermediate GtkAlignment widgets (which has been
+	    deprecated since GTK+ 3.14) and directly add their child VBox
+	    to the parents, and then set the margin of the child VBox directly.
+	  - The required GTK+ >= 3.14 is already satisfied by previous commit.
+
+2016-01-22  Theppitak Karoonboonyanan  <theppitak@gmail.com>
+
+	Replace deprecated GtkMisc alignment functions.
+
+	* src/scim_thai_imengine_setup.cpp (create_setup_window):
+	  - Replace deprecated gtk_misc_set_alignment() (since GTK+ 3.16)
+	    with gtk_label_set_xalign() and gtk_label_set_yalign().
+	* configure.ac:
+	  - Require GTK+ >= 3.16.
+
+2016-01-21  Theppitak Karoonboonyanan  <theppitak@gmail.com>
+
+	* configure.ac, src/*.h, src/*.cpp: Update my e-mail address.
+
+2016-01-21  Theppitak Karoonboonyanan  <theppitak@gmail.com>
+
+	* configure.ac: Post-release version suffix added.
+
 2012-06-09  Theppitak Karoonboonyanan  <thep@linux.thai.net>
 
 	* configure.ac, NEWS:

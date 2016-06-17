@@ -1,6 +1,6 @@
 /* -*- Mode: C; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- */
 /*
- *  Copyright (C) 2006 Theppitak Karoonboonyanan <thep@linux.thai.net>
+ *  Copyright (C) 2006 Theppitak Karoonboonyanan <theppitak@gmail.com>
  *
  *  This program is free software; you can redistribute it and/or modify
  *  it under the terms of the GNU General Public License as published by
@@ -175,16 +175,13 @@ create_setup_window ()
         label = gtk_label_new (_("Keyboard layout:"));
         gtk_widget_show (label);
         gtk_box_pack_start (GTK_BOX (window), label, FALSE, FALSE, 0);
-        gtk_misc_set_alignment (GTK_MISC (label), 0, 0.5);
-
-        alignment = gtk_alignment_new (0.5, 0.5, 1, 1);
-        gtk_widget_show (alignment);
-        gtk_container_add (GTK_CONTAINER (window), alignment);
-        gtk_alignment_set_padding (GTK_ALIGNMENT (alignment), 0, 0, 12, 0);
+        gtk_label_set_xalign (GTK_LABEL (label), 0);
+        gtk_label_set_yalign (GTK_LABEL (label), 0.5);
 
         vbox = gtk_box_new (GTK_ORIENTATION_VERTICAL, 0);
         gtk_widget_show (vbox);
-        gtk_container_add (GTK_CONTAINER (alignment), vbox);
+        gtk_widget_set_margin_start (vbox, 12);
+        gtk_box_pack_start (GTK_BOX (window), vbox, FALSE, FALSE, 0);
 
         // - Ketmanee keyboard layout
         __ketmanee_radio
@@ -238,16 +235,13 @@ create_setup_window ()
         label = gtk_label_new (_("Input sequence check mode:"));
         gtk_widget_show (label);
         gtk_box_pack_start (GTK_BOX (window), label, FALSE, FALSE, 0);
-        gtk_misc_set_alignment (GTK_MISC (label), 0, 0.5);
-
-        alignment = gtk_alignment_new (0.5, 0.5, 1, 1);
-        gtk_widget_show (alignment);
-        gtk_container_add (GTK_CONTAINER (window), alignment);
-        gtk_alignment_set_padding (GTK_ALIGNMENT (alignment), 0, 0, 12, 0);
+        gtk_label_set_xalign (GTK_LABEL (label), 0);
+        gtk_label_set_yalign (GTK_LABEL (label), 0.5);
 
         vbox = gtk_box_new (GTK_ORIENTATION_VERTICAL, 0);
         gtk_widget_show (vbox);
-        gtk_container_add (GTK_CONTAINER (alignment), vbox);
+        gtk_widget_set_margin_start (vbox, 12);
+        gtk_box_pack_start (GTK_BOX (window), vbox, FALSE, FALSE, 0);
 
         // - "No Check" choice
         __nocheck_radio

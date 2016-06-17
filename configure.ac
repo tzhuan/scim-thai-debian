@@ -2,12 +2,12 @@
 # Process this file with autoconf to produce a configure script.
 
 AC_PREREQ(2.59)
-AC_INIT(scim-thai, 0.1.3, thep@linux.thai.net)
+AC_INIT(scim-thai, 0.1.4, theppitak@gmail.com)
 AC_CONFIG_SRCDIR([src/scim_thai_imengine.h])
 AC_CONFIG_HEADER([config.h])
 AC_CONFIG_MACRO_DIR([m4])
 
-AM_INIT_AUTOMAKE
+AM_INIT_AUTOMAKE([dist-xz no-dist-gzip])
 
 # gettext
 AM_GNU_GETTEXT_VERSION([0.18.1])
@@ -47,6 +47,7 @@ AM_CONDITIONAL(SCIM_BUILD_SETUP, [test "$SCIM_HAS_GTKUTILS" = "yes"])
 
 if test "$SCIM_HAS_GTKUTILS" = "yes"; then
   SCIM_BUILD_SETUP=1
+  PKG_CHECK_MODULES(GTK, [gtk+-3.0 >= 3.16])
 else
   SCIM_BUILD_SETUP=0
 fi
@@ -90,8 +91,9 @@ else
 fi
 AC_SUBST(SCIM_DEBUG_FLAGS)
 
-SCIM_ICONDIR=`$PKG_CONFIG --variable=icondir scim`
-SCIM_MODULEDIR=`$PKG_CONFIG --variable=moduledir scim`
+RAW_PKG_CONFIG="$PKG_CONFIG --define-variable=prefix='\${prefix}'"
+SCIM_ICONDIR=`$RAW_PKG_CONFIG --variable=icondir scim`
+SCIM_MODULEDIR=`$RAW_PKG_CONFIG --variable=moduledir scim`
 
 if test "x$SCIM_ICONDIR" = "x"; then
   SCIM_ICONDIR=${datadir}/scim/icons
