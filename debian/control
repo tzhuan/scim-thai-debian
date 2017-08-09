@@ -15,7 +15,7 @@ Build-Depends:
 Vcs-Git: https://anonscm.debian.org/git/collab-maint/scim-thai.git
 Vcs-Browser: https://anonscm.debian.org/cgit/collab-maint/scim-thai.git
 Homepage: https://linux.thai.net/projects/libthai
-Standards-Version: 3.9.8
+Standards-Version: 4.0.0
 
 Package: scim-thai
 Architecture: any
