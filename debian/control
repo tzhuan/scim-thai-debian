@@ -12,8 +12,8 @@ Build-Depends:
  libscim-dev (>= 1.4.14-2),
  libthai-dev,
  pkg-config
-Vcs-Git: https://anonscm.debian.org/git/collab-maint/scim-thai.git
-Vcs-Browser: https://anonscm.debian.org/cgit/collab-maint/scim-thai.git
+Vcs-Git: https://salsa.debian.org/debian/scim-thai.git
+Vcs-Browser: https://salsa.debian.org/debian/scim-thai
 Homepage: https://linux.thai.net/projects/libthai
 Standards-Version: 4.0.0
 
