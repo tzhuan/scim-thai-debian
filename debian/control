@@ -15,7 +15,7 @@ Build-Depends:
 Vcs-Git: https://salsa.debian.org/debian/scim-thai.git
 Vcs-Browser: https://salsa.debian.org/debian/scim-thai
 Homepage: https://linux.thai.net/projects/libthai
-Standards-Version: 4.0.0
+Standards-Version: 4.1.3
 
 Package: scim-thai
 Architecture: any
