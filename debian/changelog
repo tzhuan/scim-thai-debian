@@ -1,6 +1,7 @@
 scim-thai (0.1.4-4) UNRELEASED; urgency=medium
 
   * d/copyright: Change Format URL to correct one
+  * d/changelog: Remove trailing whitespaces
 
  -- Ondřej Nový <onovy@debian.org>  Mon, 01 Oct 2018 10:23:58 +0200
 
@@ -166,7 +167,7 @@ scim-thai (0.1.1-4) unstable; urgency=low
     - Fix typo '$(MAKE) maintainerclan'
     - Clean other changed files left over from 'make maintainer-clean'
     - 'config.status' depends on 'configure.ac' instead of 'configure'
-    - Make sure m4/ exists before auroreconf 
+    - Make sure m4/ exists before auroreconf
 
  -- Theppitak Karoonboonyanan <thep@debian.org>  Sat, 16 Jan 2010 17:28:27 +0700
 
