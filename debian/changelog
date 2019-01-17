@@ -1,9 +1,15 @@
 scim-thai (0.1.4-4) UNRELEASED; urgency=medium
 
+  [ Ondřej Nový ]
   * d/copyright: Change Format URL to correct one
   * d/changelog: Remove trailing whitespaces
 
- -- Ondřej Nový <onovy@debian.org>  Mon, 01 Oct 2018 10:23:58 +0200
+  [ Theppitak Karoonboonyanan ]
+  * Switch to dh level 12
+    - d/control: B-Dep on debhelper-compat (= 12) instead of debhelper
+    - d/compat: Removed
+
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Thu, 17 Jan 2019 16:30:58 +0700
 
 scim-thai (0.1.4-3) unstable; urgency=medium
 
