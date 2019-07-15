@@ -8,8 +8,9 @@ scim-thai (0.1.4-4) UNRELEASED; urgency=medium
   * Switch to dh level 12
     - d/control: B-Dep on debhelper-compat (= 12) instead of debhelper
     - d/compat: Removed
+  * d/gbp.conf: Added, following DEP-14
 
- -- Theppitak Karoonboonyanan <thep@debian.org>  Thu, 17 Jan 2019 16:30:58 +0700
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Mon, 15 Jul 2019 17:01:56 +0700
 
 scim-thai (0.1.4-3) unstable; urgency=medium
 
