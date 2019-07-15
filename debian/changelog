@@ -9,8 +9,9 @@ scim-thai (0.1.4-4) UNRELEASED; urgency=medium
     - d/control: B-Dep on debhelper-compat (= 12) instead of debhelper
     - d/compat: Removed
   * d/gbp.conf: Added, following DEP-14
+  * d/gbp.conf: Use --source-only-changes by default
 
- -- Theppitak Karoonboonyanan <thep@debian.org>  Mon, 15 Jul 2019 17:01:56 +0700
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Mon, 15 Jul 2019 17:05:18 +0700
 
 scim-thai (0.1.4-3) unstable; urgency=medium
 
