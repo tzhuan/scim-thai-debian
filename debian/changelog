@@ -10,8 +10,9 @@ scim-thai (0.1.4-4) UNRELEASED; urgency=medium
     - d/compat: Removed
   * d/gbp.conf: Added, following DEP-14
   * d/gbp.conf: Use --source-only-changes by default
+  * Bump Standards-Version to 4.4.0 (no changes)
 
- -- Theppitak Karoonboonyanan <thep@debian.org>  Mon, 15 Jul 2019 17:05:18 +0700
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Fri, 19 Jul 2019 14:15:12 +0700
 
 scim-thai (0.1.4-3) unstable; urgency=medium
 
