@@ -12,8 +12,9 @@ scim-thai (0.1.4-4) UNRELEASED; urgency=medium
   * d/gbp.conf: Use --source-only-changes by default
   * Bump Standards-Version to 4.4.0 (no changes)
   * d/copyright: Update years on packaging
+  * d/control: Drop B-Dep on ancient dpkg-dev 1.16.2
 
- -- Theppitak Karoonboonyanan <thep@debian.org>  Sat, 20 Jul 2019 16:09:52 +0700
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Mon, 29 Jul 2019 18:11:01 +0700
 
 scim-thai (0.1.4-3) unstable; urgency=medium
 
