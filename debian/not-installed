@@ -1,0 +1,4 @@
+usr/lib/*/*/*/IMEngine/*.la
+usr/lib/*/*/*/IMEngine/*.a
+usr/lib/*/*/*/SetupUI/*.la
+usr/lib/*/*/*/SetupUI/*.a
