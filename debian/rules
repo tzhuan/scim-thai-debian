@@ -9,6 +9,9 @@ export DEB_BUILD_MAINT_OPTIONS := hardening=+bindnow
 %:
 	dh $@
 
+override_dh_autoreconf:
+	dh_autoreconf --as-needed
+
 override_dh_auto_install:
 	dh_auto_install --destdir=debian/tmp
 
