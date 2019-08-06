@@ -1,4 +1,4 @@
-scim-thai (0.1.4-4) UNRELEASED; urgency=medium
+scim-thai (0.1.4-4) unstable; urgency=medium
 
   [ Ondřej Nový ]
   * d/copyright: Change Format URL to correct one
@@ -16,7 +16,7 @@ scim-thai (0.1.4-4) UNRELEASED; urgency=medium
   * d/rules: dh_autoreconf --as-needed to avoid unnecessary deps
   * d/not-installed: Added to confirm dh_missing on *.a, *.la exclusion
 
- -- Theppitak Karoonboonyanan <thep@debian.org>  Mon, 05 Aug 2019 13:09:44 +0700
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Tue, 06 Aug 2019 12:31:19 +0700
 
 scim-thai (0.1.4-3) unstable; urgency=medium
 
