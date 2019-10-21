@@ -1,3 +1,9 @@
+scim-thai (0.1.4-5) UNRELEASED; urgency=medium
+
+  * d/watch: Update to version 4
+
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Mon, 21 Oct 2019 12:06:57 +0700
+
 scim-thai (0.1.4-4) unstable; urgency=medium
 
   [ Ondřej Nový ]
