@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: scim-thai
 Upstream-Contact: Theppitak Karoonboonyanan <theppitak@gmail.com>
-Source: ftp://linux.thai.net/pub/thailinux/software/libthai/
+Source: https://linux.thai.net/pub/thailinux/software/libthai/
 
 Files: *
 Copyright: 2006-2016 Theppitak Karoonboonyanan <theppitak@gmail.com>
