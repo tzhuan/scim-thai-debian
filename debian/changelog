@@ -1,8 +1,10 @@
 scim-thai (0.1.4-5) UNRELEASED; urgency=medium
 
   * d/watch: Update to version 4
+  * d/gbp.conf: Remove the 'buildpackage' section.
+    This should be for per-user options.
 
- -- Theppitak Karoonboonyanan <thep@debian.org>  Mon, 21 Oct 2019 12:06:57 +0700
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Wed, 30 Dec 2020 00:40:46 +0700
 
 scim-thai (0.1.4-4) unstable; urgency=medium
 
