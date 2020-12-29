@@ -4,8 +4,9 @@ scim-thai (0.1.4-5) UNRELEASED; urgency=medium
   * d/gbp.conf: Remove the 'buildpackage' section.
     This should be for per-user options.
   * Switch to debhelper-compat 13
+  * Declare compliance with Debian Policy 4.5.1 (no changes)
 
- -- Theppitak Karoonboonyanan <thep@debian.org>  Wed, 30 Dec 2020 00:42:41 +0700
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Wed, 30 Dec 2020 00:44:14 +0700
 
 scim-thai (0.1.4-4) unstable; urgency=medium
 
