@@ -21,4 +21,3 @@ override_dh_makeshlibs:
 
 binary-indep:
 # We have nothing to do.
-
