@@ -1,11 +1,16 @@
 scim-thai (0.1.4-5) UNRELEASED; urgency=medium
 
+  [ Theppitak Karoonboonyanan ]
   * d/watch: Update to version 4
   * d/gbp.conf: Remove the 'buildpackage' section.
     This should be for per-user options.
   * Switch to debhelper-compat 13
   * Declare compliance with Debian Policy 4.5.1 (no changes)
   * d/copyright: Use HTTPS in Source field
+
+  [ Debian Janitor ]
+  * Trim trailing whitespace.
+  * Update standards version to 4.6.1, no changes needed.
 
  -- Theppitak Karoonboonyanan <thep@debian.org>  Wed, 30 Dec 2020 00:45:06 +0700
 
@@ -286,4 +291,3 @@ scim-thai (0.1.0-1) unstable; urgency=low
   * Initial release. (Closes: #379010)
 
  -- Theppitak Karoonboonyanan <thep@linux.thai.net>  Fri, 21 Jul 2006 08:32:06 +0700
-
