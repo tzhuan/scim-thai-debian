@@ -14,8 +14,9 @@ scim-thai (0.1.4-5) UNRELEASED; urgency=medium
 
   [ Theppitak Karoonboonyanan ]
   * Declare compliance with Debian Policy 4.6.2 (no changes)
+  * d/copyright: Update years on packaging.
 
- -- Theppitak Karoonboonyanan <thep@debian.org>  Fri, 24 Feb 2023 20:12:03 +0700
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Fri, 24 Feb 2023 20:12:57 +0700
 
 scim-thai (0.1.4-4) unstable; urgency=medium
 
