@@ -12,7 +12,10 @@ scim-thai (0.1.4-5) UNRELEASED; urgency=medium
   * Trim trailing whitespace.
   * Update standards version to 4.6.1, no changes needed.
 
- -- Theppitak Karoonboonyanan <thep@debian.org>  Wed, 30 Dec 2020 00:45:06 +0700
+  [ Theppitak Karoonboonyanan ]
+  * Declare compliance with Debian Policy 4.6.2 (no changes)
+
+ -- Theppitak Karoonboonyanan <thep@debian.org>  Fri, 24 Feb 2023 20:12:03 +0700
 
 scim-thai (0.1.4-4) unstable; urgency=medium
 
