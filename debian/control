@@ -10,7 +10,7 @@ Build-Depends:
  libltdl-dev,
  libscim-dev (>= 1.4.14-2),
  libthai-dev,
- pkg-config
+ pkgconf
 Vcs-Git: https://salsa.debian.org/debian/scim-thai.git
 Vcs-Browser: https://salsa.debian.org/debian/scim-thai
 Homepage: https://linux.thai.net/projects/libthai
